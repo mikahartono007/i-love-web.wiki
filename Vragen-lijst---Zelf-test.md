@@ -1,11 +1,24 @@
 1. Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
+- 3
+- https://github.com/mikahartono007/look-and-feel-corporate-identity/issues/19
 2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
+- 2
+- https://github.com/mikahartono007/look-and-feel-corporate-identity/commit/ca1be1ec5b8e7e9b8152d6d489badeca74da230d
 3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
+- 2.5
+- https://www.figma.com/design/UpvRRLcj1q2KhrlFUm3Iqe/interface-inventory?node-id=4233-80&t=0GUwdGyWs343Nre0-0
+- https://www.figma.com/design/gVEDScpPYpcmfE0s0rSIRq/schets-bloemveld?node-id=0-1&p=f&t=X704ucRjBMDTG8YM-0
 4. Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
+- 2
+- https://mikahartono007.github.io/layout-in-css/
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
-
+- 1
+- https://github.com/mikahartono007/look-and-feel-corporate-identity/issues/14
 6. Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
+- 2
+- https://github.com/mikahartono007/look-and-feel-corporate-identity/commit/9f1114d6a6b4aeb48ffb69416ea427218291988c
 7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
+- 1
 8. Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
 9. Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
 10. Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
